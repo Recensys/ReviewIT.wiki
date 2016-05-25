@@ -6,5 +6,5 @@ However, performing these type of studies is rather challenging as:
 * they require the cooperation of a team of researchers to ensure quality and avoid bias.
 For these reasons such methods require heavy tool support, which is currently very limited.  Therefore, the purpose of the system is to provide appropriate tool support for these methods.
 
-# References
+### References
 [4] B. A. Kitchenham, T. Dyba, and M. Jorgensen. Evidence-Based Software Engineering. In Proceedings of the 26th International Conference on Soft- ware Engineering, pages 273–281, Washington, DC, USA, 2004. IEEE Computer Society.
